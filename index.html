@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GitHub Explorer — Search any GitHub user and explore their profile, repositories, stats, and more. Built with JavaScript Fetch API.">
+  <title>GitHub Explorer — API Integration Project</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="app-wrapper">
+
+    <!-- ========== HEADER ========== -->
+    <header class="app-header" id="appHeader">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        GitHub Explorer
+      </div>
+      <h1>Explore any <span class="gradient-text">GitHub</span> profile</h1>
+      <p>Search for a GitHub username to view their profile, repositories, stats, and more — powered by the GitHub API.</p>
+    </header>
+
+    <!-- ========== SEARCH ========== -->
+    <div class="search-section" id="searchSection">
+      <div class="search-group">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Enter a GitHub username..."
+          autocomplete="off"
+        >
+        <button class="btn-search" id="searchBtn">
+          🔍 Search
+        </button>
+      </div>
+      <div class="quick-search">
+        <button class="quick-chip" data-user="torvalds" id="chip-torvalds">torvalds</button>
+        <button class="quick-chip" data-user="gaearon" id="chip-gaearon">gaearon</button>
+        <button class="quick-chip" data-user="sindresorhus" id="chip-sindresorhus">sindresorhus</button>
+        <button class="quick-chip" data-user="tj" id="chip-tj">tj</button>
+        <button class="quick-chip" data-user="getify" id="chip-getify">getify</button>
+      </div>
+    </div>
+
+    <!-- ========== DYNAMIC CONTENT AREA ========== -->
+    <div id="contentArea">
+      <div class="initial-state">
+        <div class="initial-icon">🔎</div>
+        <h3>Search for a GitHub user</h3>
+        <p>Enter a username above or click one of the quick search suggestions to explore a profile.</p>
+      </div>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="app-footer">
+      <p>&copy; 2025 <a href="#">Synent Technologies</a>. Powered by GitHub API. Built with ❤️</p>
+    </footer>
+
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
